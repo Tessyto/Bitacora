@@ -6,4 +6,7 @@ Disponible en navegador (PWA), Windows y Android, en 27 idiomas.
 
 ## Demo
 
+https://tessyto.github.io/Bitacora/
+
+
 - [Política de privacidad](privacidad.html)
