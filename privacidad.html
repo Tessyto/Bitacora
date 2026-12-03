@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bitácora · Privacidad</title>
+    <meta name="description" content="Política de privacidad de Bitácora: tus datos se quedan en tu dispositivo." />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <style>
+      :root {
+        --paper: #f6f4ef;
+        --sheet: #fffdf8;
+        --ink: #20211f;
+        --muted: #6e7169;
+        --line: #dcd9d1;
+        --sage: #3e6b60;
+        --serif: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+        --sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.65; }
+      main { max-width: 720px; margin: 0 auto; padding: 48px 24px 64px; }
+      .brand { font-family: var(--serif); font-size: 22px; margin: 0 0 8px; }
+      .brand span { letter-spacing: -2px; font-weight: bold; }
+      .eyebrow { font-size: 11px; text-transform: uppercase; letter-spacing: 0.16em; color: var(--sage); font-weight: 600; margin: 0 0 10px; }
+      h1 { font-family: var(--serif); font-size: clamp(30px, 6vw, 42px); font-weight: normal; line-height: 1.15; margin: 0 0 8px; }
+      h2 { font-family: var(--serif); font-size: 22px; font-weight: normal; margin: 36px 0 10px; border-top: 1px solid var(--line); padding-top: 18px; }
+      h3 { font-size: 15px; margin: 20px 0 6px; }
+      p, li { color: #33352f; }
+      .lede { color: var(--muted); font-size: 17px; margin: 0 0 24px; }
+      .note { background: var(--sheet); border: 1px solid var(--line); padding: 16px 18px; font-size: 14px; margin: 20px 0; }
+      a { color: var(--sage); }
+      .lang-switch { display: flex; gap: 10px; margin: 0 0 28px; }
+      .lang-switch button { border: 1px solid var(--line); background: transparent; padding: 8px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+      .lang-switch button[aria-pressed='true'] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+      [hidden] { display: none !important; }
+      footer { margin-top: 46px; border-top: 1px solid var(--line); padding-top: 16px; font-size: 12px; color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="brand"><span>b.</span> bitácora</p>
+      <div class="lang-switch" role="group" aria-label="Idioma / Language">
+        <button type="button" data-lang="es" aria-pressed="true">Español</button>
+        <button type="button" data-lang="en" aria-pressed="false">English</button>
+      </div>
+
+      <section data-lang="es">
+        <p class="eyebrow">Privacidad</p>
+        <h1>Tus datos se quedan en tu dispositivo</h1>
+        <p class="lede">Bitácora no tiene cuentas, servidores, analítica ni anuncios. Todo lo que escribes se guarda solo en el almacenamiento local de la aplicación.</p>
+
+        <div class="note">
+          <strong>Resumen:</strong> registros, perfil, medidas y preferencias se guardan en el dispositivo. No se envían a ningún servidor. La app solo comparte algo cuando tú lo pides (copia, código de transferencia o PDF).
+        </div>
+
+        <h2>Qué se guarda</h2>
+        <ul>
+          <li>Registros diarios: fecha, dolor (0-10), sueño, energía, síntomas, medicación y notas.</li>
+          <li>Perfil: nombre o alias, condición, patrocinio opcional, medicación y síntomas propios.</li>
+          <li>Medidas corporales: altura y peso, solo si decides guardarlas, para calcular el IMC.</li>
+          <li>Preferencias: idioma, unidades y recordatorio.</li>
+          <li>Copias automáticas dentro de la app y, en Android y escritorio, en la carpeta de datos de la aplicación.</li>
+        </ul>
+
+        <h2>Qué no hace</h2>
+        <ul>
+          <li>No envía datos a servidores ni a terceros.</li>
+          <li>No usa analítica, rastreadores ni publicidad.</li>
+          <li>No vende datos ni pide registro.</li>
+          <li>No accede a contactos, cámara, micrófono ni ubicación.</li>
+        </ul>
+
+        <h2>Cuándo sale un dato</h2>
+        <p>Solo cuando tú lo decides: al descargar o compartir una copia, al crear un código de transferencia, al generar y compartir el informe PDF o al abrir un enlace de apoyo. La app nunca lo hace sola.</p>
+
+        <h2>Permisos en Android</h2>
+        <p>Notificaciones, alarmas exactas y reinicio del teléfono, solo para el recordatorio diario que tú activas. No se pide ningún otro permiso.</p>
+
+        <h2>Tus controles</h2>
+        <p>Puedes borrar todo desde <em>Ajustes → Tus datos</em>. Antes de borrar los datos del navegador o desinstalar la app, descarga una copia de seguridad.</p>
+
+        <h2>Aviso sanitario</h2>
+        <p>Bitácora no es un producto sanitario, no diagnostica y no sustituye la valoración de un profesional. Está pensada para personas adultas que quieren preparar mejor su consulta.</p>
+
+        <h2>Contacto</h2>
+        <p>Usa la dirección de contacto publicada en la ficha de la tienda o en el repositorio del proyecto. Si usas una copia autoalojada, el responsable es quien te la distribuye.</p>
+      </section>
+
+      <section data-lang="en" hidden>
+        <p class="eyebrow">Privacy</p>
+        <h1>Your data stays on your device</h1>
+        <p class="lede">Bitácora has no accounts, servers, analytics or ads. Everything you write is stored only in the app's local storage.</p>
+
+        <div class="note">
+          <strong>Summary:</strong> entries, profile, measurements and preferences stay on the device. Nothing is sent to a server. The app only shares something when you ask it to (backup, transfer code or PDF).
+        </div>
+
+        <h2>What is stored</h2>
+        <ul>
+          <li>Daily entries: date, pain (0-10), sleep, energy, symptoms, medication and notes.</li>
+          <li>Profile: name or alias, condition, optional sponsor, medication and custom symptoms.</li>
+          <li>Body measurements: height and weight, only if you save them, to calculate BMI.</li>
+          <li>Preferences: language, units and reminder.</li>
+          <li>Automatic backups inside the app and, on Android and desktop, in the app's data folder.</li>
+        </ul>
+
+        <h2>What it never does</h2>
+        <ul>
+          <li>No data sent to servers or third parties.</li>
+          <li>No analytics, trackers or ads.</li>
+          <li>No data sale and no sign-up.</li>
+          <li>No access to contacts, camera, microphone or location.</li>
+        </ul>
+
+        <h2>When data leaves the app</h2>
+        <p>Only when you choose: downloading or sharing a backup, creating a transfer code, generating and sharing the PDF report, or opening a support link. The app never does it on its own.</p>
+
+        <h2>Android permissions</h2>
+        <p>Notifications, exact alarms and boot completed, only for the daily reminder you enable. Nothing else is requested.</p>
+
+        <h2>Your controls</h2>
+        <p>Delete everything in <em>Settings → Your data</em>. Download a backup before clearing browser data or uninstalling the app.</p>
+
+        <h2>Health disclaimer</h2>
+        <p>Bitácora is not a medical device, does not diagnose and does not replace professional assessment. It is intended for adults preparing for an appointment.</p>
+
+        <h2>Contact</h2>
+        <p>Use the contact email published in the store listing or project repository. For self-hosted copies, the distributor is responsible.</p>
+      </section>
+
+      <footer>Última actualización / Last updated: 2 de diciembre de 2026 · Bitácora · <a href="./index.html">Volver a la app / Back to the app</a></footer>
+    </main>
+    <script>
+      const buttons = [...document.querySelectorAll('.lang-switch button')]
+      const sections = [...document.querySelectorAll('section[data-lang]')]
+      buttons.forEach((button) => {
+        button.addEventListener('click', () => {
+          const lang = button.dataset.lang
+          buttons.forEach((item) => item.setAttribute('aria-pressed', String(item === button)))
+          sections.forEach((section) => { section.hidden = section.dataset.lang !== lang })
+          document.documentElement.lang = lang
+        })
+      })
+    </script>
+  </body>
+</html>
